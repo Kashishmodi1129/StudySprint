@@ -1,0 +1,25 @@
+# Gradle & Android Studio
+.gradle/
+build/
+**/build/
+local.properties
+*.iml
+.idea/
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Generated APK/AAB binaries
+*.apk
+*.ap_
+*.aab
+*.dex
+
+# Keystore & signing
+*.jks
+*.keystore
+
+# Logs & temp files
+*.log
+hs_err_pid*
